@@ -9,6 +9,7 @@ function Navbar() {
         <Link to="/">Inicio</Link>
         <Link to="/servicios">Servicios</Link>   {/* Nuevo enlace */}
         <Link to="/contacto">Contacto</Link>
+        <Link to="/api">API Clima</Link>          {/* Nuevo enlace */}      
       </div>
     </nav>
   );

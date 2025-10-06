@@ -1,0 +1,47 @@
+.api-container {
+  text-align: center;
+  padding: 3rem;
+  background: linear-gradient(135deg, #b3e5fc, #e1f5fe);
+  min-height: calc(100vh - 70px);
+}
+
+.api-container h2 {
+  color: #01579b;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.weather-card {
+  background: white;
+  padding: 2rem;
+  margin: 2rem auto;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: scale(1.05);
+}
+
+.weather-card img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.weather-card h3 {
+  color: #0277bd;
+  margin-bottom: 10px;
+}
+
+.weather-card p {
+  margin: 6px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
